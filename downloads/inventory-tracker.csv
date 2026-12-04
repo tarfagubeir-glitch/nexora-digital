@@ -1,0 +1,2 @@
+SKU,Item name,Opening stock,Received,Sold,Damaged,Unit cost,Currency,Reorder level,Notes
+EXAMPLE-001,Example item,10,5,3,1,4,USD,5,Delete sample row
